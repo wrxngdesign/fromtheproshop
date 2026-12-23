@@ -2,3 +2,5 @@ wrangler.jsonc
 README.md
 .git
 .github
+.wrangler/
+node_modules/
